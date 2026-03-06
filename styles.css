@@ -1,0 +1,56 @@
+/* Styling for a typewriter dossier aesthetic */
+body {
+    background-color: #2c2c2c;
+    font-family: "Courier New", Courier, monospace;
+    display: flex;
+    justify-content: center;
+  }
+  
+  #email {
+    /* User Story Requirements */
+    padding: 50px;
+    margin-top: 50px;
+    width: 500px;
+    border: 2px solid #333;
+    box-sizing: border-box; /* Ensures total width remains 500px */
+    
+    /* Aesthetic Styles */
+    background-color: #f4f1ea;
+    color: #1a1a1a;
+    box-shadow: 8px 8px 0px #000;
+    line-height: 1.6;
+  }
+  
+  #confidential, #top-secret {
+    /* User Story Requirements */
+    display: inline-block;
+    padding: 10px;
+    margin-left: 20px;
+    border: 4px solid currentColor;
+    font-weight: bold;
+  }
+  
+  #confidential {
+    color: #d32f2f; 
+    transform: rotate(-10deg); /* CSS transform requirement */
+  }
+  
+  #top-secret {
+    color: #000;
+    transform: rotate(5deg); /* CSS transform requirement */
+  }
+  
+  p {
+    margin-top: 25px;
+  }
+  
+  .blurred {
+    /* User Story Requirement */
+    filter: blur(3px);
+    
+    /* Redaction visual effect */
+    background-color: #1a1a1a;
+    color: transparent;
+    padding: 0 2px;
+  }
+  
